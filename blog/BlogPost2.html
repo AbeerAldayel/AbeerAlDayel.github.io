@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1180" />
+
+<title>A New Chapter, A Familiar Passion | Abeer Ibraheem Aldayel</title>
+
+<meta name="keywords" content="Abeer Ibraheem Aldayel, Blog, Personal Notes, Academia, Computer Science" />
+<meta name="description" content="A New Chapter, A Familiar Passion — a personal reflection on academia, teaching, research, and a new academic chapter." />
+
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css"/>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Source Sans Pro", Arial, sans-serif;
+    background: #ffffff;
+    color: #2b2b2b;
+    line-height: 1.65;
+}
+
+a {
+    color: #8b3a3a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Banner */
+.hero-banner {
+    max-width: 1180px;
+    height: 150px;
+    margin: 36px auto 26px;
+    padding: 0 32px;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    opacity: 0.94;
+}
+
+/* Identity + menu */
+.identity-nav {
+    max-width: 1180px;
+    margin: 0 auto 38px;
+    padding: 0 32px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.identity {
+    flex-shrink: 0;
+}
+
+.identity h1 {
+    margin: 0;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.08;
+    color: #3f3a37;
+    letter-spacing: -0.3px;
+}
+
+.identity .position,
+.identity .email {
+    display: inline-block;
+    margin-top: 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.identity .position {
+    margin-right: 12px;
+    color: #6a5550;
+}
+
+.identity .email {
+    color: #8b3a3a;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.main-nav a {
+    display: block;
+    padding: 10px 11px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #222;
+    text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+    color: #8b3a3a;
+}
+
+/* Page */
+.page {
+    max-width: 1180px;
+    margin: 0 auto 70px;
+    padding: 0 32px;
+}
+
+.section-signature {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    font-style: italic;
+    font-weight: 300;
+    color: #7a3434;
+    letter-spacing: 0.7px;
+    margin-bottom: 4px;
+    opacity: 0.95;
+}
+
+.page h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 26px;
+    color: #222;
+}
+
+/* Blog strip */
+.blog-strip {
+    margin-bottom: 30px;
+    background: #fafafa;
+    border-left: 5px solid #9b4b45;
+    padding: 22px 26px;
+    border-radius: 8px;
+}
+
+.blog-strip h3 {
+    margin: 0 0 14px;
+    font-size: 21px;
+    color: #835c3b;
+}
+
+.blog-strip-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.blog-strip-item {
+    flex: 0 0 auto;
+    background: #ffffff;
+    border: 1px solid #eadfda;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #7a3434;
+    white-space: nowrap;
+}
+
+.blog-strip-item:hover {
+    background: #fffaf8;
+}
+
+/* Blog article */
+.post-card {
+    background: #ffffff;
+    border-left: 5px solid #9b4b45;
+    border-radius: 8px;
+    padding: 36px 42px;
+    box-shadow: 0 0 0 1px #f0eeee;
+}
+
+.post-title {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.18;
+    color: #3f3a37;
+    margin-bottom: 10px;
+}
+
+.post-meta {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.post-body {
+    font-size: 18px;
+    line-height: 1.78;
+    max-width: 890px;
+}
+
+.post-body p {
+    margin: 0 0 22px;
+}
+
+.post-body blockquote {
+    margin: 28px 0;
+    padding: 20px 24px;
+    background: #fffaf8;
+    border-left: 4px solid #c9a37a;
+    color: #555;
+    font-size: 17px;
+    line-height: 1.75;
+    border-radius: 6px;
+}
+
+.post-body hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin: 36px 0;
+}
+
+/* Academic journey photographs */
+.journey-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 32px 0 36px;
+}
+
+.journey-gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.journey-gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #faf9f7;
+    border: 1px solid #eee7e2;
+    border-radius: 8px;
+    padding: 6px;
+    transition: opacity 0.2s ease;
+}
+
+.journey-gallery img:hover {
+    opacity: 0.85;
+}
+
+.journey-gallery figcaption {
+    font-size: 14px;
+    color: #777;
+    font-style: italic;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* Quran verse */
+.quran-verse {
+    font-size: 23px;
+    color: #7a3434;
+    text-align: right;
+    margin: 30px 0;
+    line-height: 1.9;
+}
+
+/* Academic program links */
+.program-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.program-links li {
+    margin-bottom: 6px;
+}
+
+/* Footer */
+.footer {
+    border-top: 1px solid #eee;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 15px;
+    color: #777;
+}
+
+.footer .contact a {
+    margin: 0 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero-banner">
+        <img src="../images/bg01.jpg" alt="Abstract geometric banner">
+    </div>
+
+    <div class="identity-nav">
+        <div class="identity">
+            <h1>Abeer Ibraheem Aldayel</h1>
+            <span class="position">CCIS, KSU</span>
+            <a class="email" href="mailto:aabeer@ksu.edu.sa">
+                aabeer@ksu.edu.sa
+            </a>
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../Research.html">Research</a></li>
+                <li><a href="../Publications.html">Publications</a></li>
+                <li><a href="../FAQ.html">FAQ</a></li>
+                <li><a href="../Media.html">Media</a></li>
+                <li><a href="../Teaching.html">Teaching/Supervision</a></li>
+                <li><a class="active" href="../Personal.html">Personal</a></li>
+                <li><a href="../Contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="page">
+
+    <div class="section-signature">Personal Notes</div>
+    <h2>Blog</h2>
+
+    <div class="blog-strip">
+        <h3>🖊️ Other Blog Posts</h3>
+
+        <div class="blog-strip-scroll">
+            <a href="BlogPost1.html" class="blog-strip-item">
+                ✨ In Memory of My Beloved Father (28 July 2025)
+            </a>
+        </div>
+    </div>
+
+    <article class="post-card">
+
+        <div class="post-title">
+            A New Chapter, A Familiar Passion
+        </div>
+
+        <div class="post-meta">
+            Written on 14 Dec 2026, Abeer Ibraheem Aldayel
+        </div>
+
+        <div class="post-body">
+
+            <p>
+                As we progress in life, some chapters bring us closer to who we have always been.
+            </p>
+
+            <p>
+                Over the years, I have found part of myself in academia. 
+                The sheer joy of teaching and the curiosity that drives every bit of research we do. 
+                Sharing knowledge with brilliant students is deeply rewarding, knowing that, 
+                in some small way, we help shape the trajectories of others' lives. 
+            </p>
+
+            <p>
+                January 2027 marks my new beginning as I officially join the Computer Science Department at our CCIS, King Saud University. 
+                The new year marks the start of a new academic chapter, but one rooted in a familiar passion. 
+                A small step from IT to CS and a new chapter building on my academic and research journey .</p>
+
+            <p>
+                Teaching has always been one of the most rewarding parts of my academic journey, 
+                so much so that I dedicated my PhD thesis in part to the students I taught as a TA. 
+                This made it all the more special that our students welcomed me to CS before my 
+                first official day with this keychain 
+                (I think I found my lucky charm for the move 🔑😊).
+            </p>
+
+            <!-- Three academic journey photographs -->
+
+            <div class="journey-gallery">
+
+                <figure>
+                    <a href="chapter-thesis.jpeg">
+                        <img src="chapter-thesis.jpeg"
+                             alt="Dedication from my PhD thesis"
+                             loading="lazy" />
+                    </a>
+                    <figcaption>
+                        A dedication from my PhD thesis.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <a href="chapter-keychain.jpeg">
+                        <img src="chapter-keychain.jpeg"
+                             alt="Computer Science keychain gifted by our students"
+                             loading="lazy" />
+                    </a>
+                    <figcaption>
+                        A little welcome to CS from our students.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <a href="chapter-ccis.jpeg">
+                        <img src="chapter-ccis.jpeg"
+                             alt="College of Computer and Information Sciences, King Saud University"
+                             loading="lazy" />
+                    </a>
+                    <figcaption>
+                        Our CCIS, King Saud University.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                Looking forward to working alongside inspiring colleagues in CS 
+                and continuing to build together in Computational Social Science, 
+                multilingual NLP, and responsible AI.
+            </p>
+
+            <p>
+                As I reach this stage in my academic journey
+                and look forward eagerly to continuing, I am grateful to my brilliant students, 
+                wonderful colleagues, and everyone who has been part of this journey. 
+                Sometimes, support comes in the most unexpected ways.
+            </p>
+
+            <blockquote>
+                “At times our own light goes out and is rekindled by a spark from another person. 
+                Each of us has cause to think with deep gratitude of those who have 
+                lighted the flame within us.”
+                <br />
+                — <strong>Albert Schweitzer</strong>
+            </blockquote>
+
+            <p>
+                Looking ahead with excitement and eagerness to keep building 
+                and exploring what lies beyond.
+            </p>
+
+            <p class="quran-verse" lang="ar" dir="rtl">
+                <strong>وقل رب زدني علما</strong>
+            </p>
+
+            <hr />
+
+            <p>
+                A little more about my new academic home and its academic programs 🌟:
+            </p>
+
+            <ul class="program-links">
+
+                <li>
+                    <strong>KSU Computer Science</strong>
+                </li>
+
+                <li>
+                    <a href="https://cs.ksu.edu.sa/en/cs"
+                       target="_blank" rel="noopener noreferrer">
+                        https://cs.ksu.edu.sa/en/cs
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://dar.ksu.edu.sa/en/overseas"
+                       target="_blank" rel="noopener noreferrer">
+                        https://dar.ksu.edu.sa/en/overseas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://studyinsaudi.sa/en"
+                       target="_blank" rel="noopener noreferrer">
+                        https://studyinsaudi.sa/en
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </article>
+
+</main>
+
+<footer class="footer">
+
+    <div class="contact">
+
+        <a href="https://twitter.com/AldayelAbeer" 
+           class="icon icon-twitter">Twitter</a>
+
+        <a href="https://github.com/AbeerAldayel" 
+           class="icon icon-github">Github</a>
+
+        <a href="https://scholar.google.com/citations?user=Ab-6howAAAAJ&hl=en" 
+           class="ai ai-google-scholar">Google Scholar</a>
+
+        <a href="mailto:aabeer@ksu.edu.sa" 
+           class="icon icon-envelope">Email</a>
+
+    </div>
+
+    <div align="center">
+        <a href="https://freehitcounters.org/">Counter</a>
+
+        <script type="text/javascript"
+            src="https://www.freevisitorcounters.com/auth.php?id=3845917d2a9f38aab07e535244f8d53945620751">
+        </script>
+
+        <script type="text/javascript"
+            src="https://www.freevisitorcounters.com/en/home/counter/385649/t/2">
+        </script>
+    </div>
+
+    <p>
+        &copy; All rights reserved. Abeer Ibraheem Aldayel.
+    </p>
+
+</footer>
+
+</body>
+</html>
